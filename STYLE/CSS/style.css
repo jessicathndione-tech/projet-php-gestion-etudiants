@@ -1,0 +1,196 @@
+* {
+
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+body {
+     background: linear-gradient(135deg, #667eea, #764ba2); 
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+
+
+  
+
+
+}
+
+
+.container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+form label {
+    font-weight: bold;
+    color: #555;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+form input:focus {
+    border-color: #667eea;
+}
+button {
+    width: 100%;
+    padding: 12px;
+    background: #667eea;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+button:hover {
+    background: #5a67d8;
+}
+a {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: #667eea;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+.container .link {
+    
+  margin-top: 20px;
+    text-align: center;
+    display: block;
+    width: 100%;
+}
+.container .link a {
+    color: #667eea;
+    text-decoration: none;
+}
+.container .link a {
+    color: #667eea;
+    text-decoration: none;
+}
+
+
+/* fiche index */
+
+/* ===== CONTAINER LARGE (ETUDIANTS) ===== */
+.container-large {
+    background: #ffffff;
+    width: 95%;
+    max-width: 1000px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* ===== RECHERCHE ===== */
+.search-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-form .search-input {
+    flex: 1;
+    padding: 12px;           
+    border-radius: 8px;      
+    border: 1px solid #ccc;  
+    font-size: 16px; 
+}
+.search-form .search-button {
+    padding: 12px 20px;      
+    background: #667eea;     
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/*  FICHE INDEX */
+
+
+/* ===== BOUTON AJOUT ===== */
+.btn-add {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 10px 15px;
+    background: #48bb78;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.btn-add:hover {
+    background: #38a169;
+}
+
+/* ===== TABLEAU ===== */
+.styled-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.styled-table th {
+    background: #667eea;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+.styled-table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.styled-table tr:hover {
+    background: #f5f5f5;
+}
+
+/* ===== ACTIONS ===== */
+.btn-edit {
+    color: #3182ce;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.btn-delete {
+    color: #e53e3e;
+    text-decoration: none;
+}
+.styled-table th, .styled-table td {
+    transition: background 0.3s ease;  /* transition douce sur le hover */
+}
+
+@media screen and (max-width: 600px) {
+    .search-form {
+        flex-direction: column;
+    }
+
+    .search-form .search-button {
+        width: 100%;
+    }
+}
+/* PAGE INDEX */
